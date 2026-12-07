@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rick and Morty - Quiz Multiversal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Portal Gun: Quiz de Personagens</h1>
+        <p>Descubra quem é o personagem vindo diretamente do multiverso!</p>
+        <div class="placar">Pontuação: <span id="pontos">0</span></div>
+    </header>
+
+    <main class="container">
+        <div id="quiz-card" class="card">
+            <img id="personagem-img" src="" alt="Personagem misterioso">
+            <div id="dicas">
+                <p><strong>Status:</strong> <span id="status">...</span></p>
+                <p><strong>Espécie:</strong> <span id="especie">...</span></p>
+                <p><strong>Origem:</strong> <span id="origem">...</span></p>
+            </div>
+            <div id="opcoes" class="opcoes-grid"></div>
+            <p id="feedback"></p>
+            <button id="btn-proximo" onclick="carregarRodada()">Próximo Personagem</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
